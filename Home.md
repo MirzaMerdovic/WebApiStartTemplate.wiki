@@ -52,10 +52,10 @@ I used Autofac because I like it the most, and most of DI providers have similar
 Upon installation of template you will have Autofac wired with Web API. 
 Regarding component registration API controllers will be registered, but all other types will need to be added under [AutofacConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/AutofacConfig.cs)
 
-### VSIX download link
-
-VSIX installer can be downloaded [here](https://visualstudiogallery.msdn.microsoft.com/5106925f-d201-452a-97f0-4dfa8c68474c)
-
 ### Visual Studio Version Support
 
 Template currently works on: VS 2013 and VS 2015 (Community and above).
+
+### VS Gallery Link
+
+VSIX installer can be downloaded [here](https://visualstudiogallery.msdn.microsoft.com/5106925f-d201-452a-97f0-4dfa8c68474c)
