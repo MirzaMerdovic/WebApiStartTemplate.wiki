@@ -29,7 +29,7 @@ Usage of [route attributes](https://www.asp.net/web-api/overview/web-api-routing
 
 "NotFound" route has been setup in order to stop bad routes to bubble to browser.
 
-"Index" route has been setup in order to make home URL not become a bad route, if you are planning to setup something fancy or use Swagger or MS Web API documentation just delete this line from [RouteConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/RouteConfig.cs).
+"Index" route has been setup in order to make home URL not become a bad route, if you are planning to setup something fancy or use [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle), or Web API Help Pages, or whatever just delete this line from [RouteConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/RouteConfig.cs).
 
     `configuration.Routes.MapHttpRoute(
                 name: "Index",
@@ -47,9 +47,10 @@ Note: You will need to provide logging provider in ApiExceptionLogger or nothing
 
 ### Autofac
 
-I used Autofac because I like it the most, and most of DI providers have similar usage so it won't be a big issue to replace it with one that you like better, and for people how are new to DI container it might be a great help.
+I used Autofac because I like it the most, and most of DI providers have similar usage so it won't be a big issue to replace it with one that you like better, and for people who are new to DI containers it might be a great help.
 
-Upon installation of template you will have Autofac wired with Web API. Regarding component registration API controllers will be registered, but all other types will need to be added under [AutofacConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/AutofacConfig.cs)
+Upon installation of template you will have Autofac wired with Web API. 
+Regarding component registration API controllers will be registered, but all other types will need to be added under [AutofacConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/AutofacConfig.cs)
 
 ### VSIX download link
 
