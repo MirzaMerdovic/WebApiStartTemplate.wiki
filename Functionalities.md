@@ -1,1 +1,0 @@
-[CORS](https://github.com/MirzaMerdovic/WebApiStartTemplate/wiki)
