@@ -56,6 +56,6 @@ Regarding component registration API controllers will be registered, but all oth
 
 VSIX installer can be downloaded [here](https://visualstudiogallery.msdn.microsoft.com/5106925f-d201-452a-97f0-4dfa8c68474c)
 
-### Future work and issues
+### Visual Studio Version Support
 
-Template currently works only with VS 2015, but I a plan to make ti available for VS 2013 in short future.
+Template currently works on: VS 2013 and VS 2015 (Community and above).
