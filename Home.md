@@ -54,7 +54,7 @@ Regarding component registration API controllers will be registered, but all oth
 
 ### Visual Studio Version Support
 
-Template currently works on: VS 2013 and VS 2015 (Community and above).
+Template currently works on: VS 2013-2017 (Community and above).
 
 ### VS Gallery Link
 
