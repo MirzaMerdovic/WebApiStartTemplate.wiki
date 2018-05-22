@@ -4,7 +4,6 @@ This is a Visual Studio template that provides main functionality that I think m
 
 Included functionalities:
 * CORS
-* Bad route handling
 * Web API exception handling
 * Web API exception logging.
 * Autofac
@@ -26,8 +25,6 @@ You can edit formatter configuration in [FormatterConfig](https://github.com/Mir
 ### Routes
 
 Usage of [route attributes](https://www.asp.net/web-api/overview/web-api-routing-and-actions/attribute-routing-in-web-api-2) has been enabled.
-
-"NotFound" route has been setup in order to stop bad routes to bubble to browser.
 
 "Index" route has been setup in order to make home URL not become a bad route, if you are planning to setup something fancy or use [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle), or Web API Help Pages, or whatever just delete this line from [RouteConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/RouteConfig.cs).
 
