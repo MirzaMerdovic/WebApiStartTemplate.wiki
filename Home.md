@@ -26,27 +26,21 @@ You can edit formatter configuration in [FormatterConfig](https://github.com/Mir
 
 Usage of [route attributes](https://www.asp.net/web-api/overview/web-api-routing-and-actions/attribute-routing-in-web-api-2) has been enabled.
 
-"Index" route has been setup in order to make home URL not become a bad route, if you are planning to setup something fancy or use [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle), or Web API Help Pages, or whatever just delete this line from [RouteConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/RouteConfig.cs).
-
-    `configuration.Routes.MapHttpRoute(
-                name: "Index",
-                routeTemplate: "",
-                defaults: new {controller = "Home", action = "Index"}
-    );`
+You cane also find some basic routing examples in [TestController](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/Controllers/TestController.cs)
 
 ### Exception Logging and Handling
 
-Web API provides means to log and handler its exception through: [IExceptionLogger](https://msdn.microsoft.com/en-us/library/system.web.http.exceptionhandling.iexceptionlogger%28v=vs.118%29.aspx?f=255&MSPPError=-2147217396) and [IExceptionHandler](https://msdn.microsoft.com/en-us/library/system.web.http.exceptionhandling.iexceptionhandler(v=vs.118).aspx) interfaces.
+Web API provides means to log and handle its exception through: [IExceptionLogger](https://msdn.microsoft.com/en-us/library/system.web.http.exceptionhandling.iexceptionlogger%28v=vs.118%29.aspx?f=255&MSPPError=-2147217396) and [IExceptionHandler](https://msdn.microsoft.com/en-us/library/system.web.http.exceptionhandling.iexceptionhandler(v=vs.118).aspx) interfaces.
 
 You can find their implementations under: [ApiExceptionLogger](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/ApiExceptionLogger.cs) and [ApiExceptionHandler](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/ApiExceptionHandler.cs).
 
-Note: You will need to provide logging provider in ApiExceptionLogger or nothing will be logged. I didn't want to implement a concrete one since they are easy to implement and everyone has their own favorite.
+Note: You will need to provide logging provider in [ApiExceptionLogger](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/ApiExceptionLogger.cs)or nothing will be logged. I didn't want to implement a concrete one since they are easy to implement and everyone has their own favorite.
 
 ### Autofac
 
-I used Autofac because I like it the most, and most of DI providers have similar usage so it won't be a big issue to replace it with one that you like better, and for people who are new to DI containers it might be a great help.
+I used [Autofac](https://autofac.org/) because I like it the most, and most of DI providers have similar usage so it won't be a big issue to replace it with one that you like better, and for people who are new to DI containers it might be a great help.
 
-Upon installation of template you will have Autofac wired with Web API. 
+Upon installation of template you will have [Autofac](https://autofac.org/)wired with Web API. 
 Regarding component registration API controllers will be registered, but all other types will need to be added under [AutofacConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/AutofacConfig.cs)
 
 ### Visual Studio Version Support
