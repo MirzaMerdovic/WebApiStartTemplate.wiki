@@ -22,6 +22,8 @@ list of concrete origins:
 Default formatter is JSON with camel case (XML formatter has been removed).
 You can edit formatter configuration in [FormatterConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/FormatterConfig.cs).
 
+In case you are going to work with files this might come in handy: https://github.com/iLexDev/ASP.NET-WebApi-MultipartDataMediaFormatter because Web API doesn't have a built in support for this like Asp.MVC does through HttpPostedFileBase.
+
 ### Routes
 
 Usage of [route attributes](https://www.asp.net/web-api/overview/web-api-routing-and-actions/attribute-routing-in-web-api-2) has been enabled.
