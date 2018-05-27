@@ -42,7 +42,7 @@ Note: You will need to provide logging provider in [ApiExceptionLogger](https://
 
 I used [Autofac](https://autofac.org/) because I like it the most, and most of DI providers have similar usage so it won't be a big issue to replace it with one that you like better, and for people who are new to DI containers it might be a great help.
 
-Upon installation of template you will have [Autofac](https://autofac.org/)wired with Web API. 
+Upon installation of template you will have [Autofac](https://autofac.org/) wired with Web API. 
 Regarding component registration API controllers will be registered, but all other types will need to be added under [AutofacConfig](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/WebApiStarter.Template/App_Start/AutofacConfig.cs)
 
 ### Visual Studio Version Support
