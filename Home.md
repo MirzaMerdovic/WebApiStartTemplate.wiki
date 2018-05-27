@@ -1,6 +1,6 @@
 # OWIN Web API Starter Template
 
-This is a Visual Studio template that provides main functionality that I think most of us implement while creating new Web API using OWIN.
+This is a Visual Studio template that provides main functionality that I think many of us implement while creating new Web API using OWIN.
 
 Included functionalities:
 * CORS
