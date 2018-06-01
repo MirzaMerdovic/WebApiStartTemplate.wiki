@@ -1,8 +1,10 @@
 # OWIN Web API Starter Template
 
 This is a Visual Studio template that provides main functionality that I think many of us implement while creating new Web API using OWIN.
+***
+> If you would like starter template for ASPNET.CORE please look into [this](https://github.com/MirzaMerdovic/DotNetCore-Starter).
+***
 
-If you would like starter template for ASPNET.CORE please look into [this](https://github.com/MirzaMerdovic/DotNetCore-Starter).
 
 Included functionalities:
 * CORS
