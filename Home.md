@@ -14,6 +14,10 @@ Included functionalities:
 * Formatters
 * Routes
 
+### Known Issues
+After install template won't be located under the "Web" group, but you can find it under "All" all by searching it by the name.
+![](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/Documents/HowToFindTemplate.png)
+
 ### CORS
 
 Allowed origins can be set in Web.config by default template will set it to: "*", but you should change it to
