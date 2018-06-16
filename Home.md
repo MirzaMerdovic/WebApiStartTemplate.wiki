@@ -14,6 +14,10 @@ Included functionalities:
 * Formatters
 * Routes
 
+### VS Gallery Link
+
+VSIX installer can be downloaded [here](https://visualstudiogallery.msdn.microsoft.com/5106925f-d201-452a-97f0-4dfa8c68474c)
+
 ### Known Issues
 After install template won't be located under the "Web" group, but you can find it under "All" all by searching it by the name.
 ![](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/Documents/HowToFindTemplate.png)
@@ -56,7 +60,3 @@ Regarding component registration API controllers will be registered, but all oth
 ### Visual Studio Version Support
 
 Template currently works on: VS 2015-2017 (Community and above).
-
-### VS Gallery Link
-
-VSIX installer can be downloaded [here](https://visualstudiogallery.msdn.microsoft.com/5106925f-d201-452a-97f0-4dfa8c68474c)
