@@ -18,10 +18,6 @@ Included functionalities:
 
 VSIX installer can be downloaded [here](https://visualstudiogallery.msdn.microsoft.com/5106925f-d201-452a-97f0-4dfa8c68474c)
 
-### Known Issues
-After install template won't be located under the "Web" group, but you can find it under "All" all by searching it by the name.
-![](https://github.com/MirzaMerdovic/WebApiStartTemplate/blob/master/WebApiStarter/Documents/HowToFindTemplate.png)
-
 ### CORS
 
 Allowed origins can be set in Web.config by default template will set it to: "*", but you should change it to
